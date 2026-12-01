@@ -344,7 +344,7 @@ procedimiento_prompt() {
     fi
     
     # Define el prompt en dos líneas con el formato clásico de Git Bash + Node
-    PS1="${user_host} ${msys_part} ${path_path} ${node_part}${git_part}\n$ "
+    PS1="${user_host} ${msys_part} ${path_part} ${node_part}${git_part}\n$ "
 }
 
 # Combinar history -a/-n y el procedimiento del prompt en PROMPT_COMMAND sin errores
